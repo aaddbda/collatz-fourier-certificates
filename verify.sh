@@ -2,7 +2,12 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 case "${1:-quick}" in quick|full) ;; *) echo "Use quick or full" >&2; exit 2;; esac
-for n in 43 44 45; do
+export PYTHONDONTWRITEBYTECODE=1 PYTHONOPTIMIZE=0
+python3 check_links.py
+# The expensive panel search is a separate, explicit opt-in.
+bash Global18/check.sh
+(cd Global22 && sha256sum --quiet -c SHA256SUMS)
+for n in 42 43 44 45; do
   printf 'Checking Global%s\n' "$n"
   bash "Global$n/check.sh" "${1:-quick}"
 done

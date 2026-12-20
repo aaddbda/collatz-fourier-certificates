@@ -12,7 +12,7 @@ Use Python 3.11 or later, Bash and GNU sha256sum on little-endian Linux. Quick c
 bash verify.sh quick
 ```
 
-For the full generators, install g++ with C++20 and OpenMP, allow several GiB of temporary disk space and run the checks sequentially.
+For the full moment generators in Global42–45, install g++ with C++20 and OpenMP, allow several GiB of temporary disk space and run the checks sequentially.
 
 ```bash
 JOBS=8 bash verify.sh full
@@ -20,10 +20,25 @@ JOBS=8 bash verify.sh full
 
 No downloads or GPU are needed. The optional floating search in Global43/propose.py is outside the verification path. The programs use Python assertions. Do not run with optimization enabled.
 
+## Scope of the inputs
+
+[Global18](Global18/panels18.tsv) records 34 finite panels of 3¹⁵ candidates each. Of these, 18 regular panels retain 670 classes at d > 16384. The other 16 are directed stress tests with d > 8388608 and 1,643 retained classes. Only the regular classes enter the Fourier sample below. [check_links.py](check_links.py) checks class identities and shared tables across stages.
+
+Both top-level modes check the recorded panel summaries. The optional raw search in `bash Global18/check.sh full` is separate. Run that command only in a fresh disposable copy on Linux with OpenMP and ample space for intermediate streams. It writes regenerated tables in place. A summary replay checks the recorded counts and intervals without re-enumerating excluded candidates.
+
+[Global22](Global22/) contains stand-alone Lean lemmas on finite bin sums and centered second moments. To check them with the pinned Lean toolchain, run
+
+```bash
+(cd Global22 && lean First.lean && lean Math.lean)
+```
+
+These lemmas are independent of the data and do not certify the full numerical pipeline. The Python replay does not require Lean.
+
 ## Results and files
 
 | Experiment | Question | Fixed-sample upper endpoint |
 |---|---|---:|
+| [Global42](Global42/corr243.tsv) | Full mod-81 autocorrelation energy with 40 nonzero lags and the zero lag | 113,543.596011 |
 | [Global43](Global43/routes.tsv) | Can 13 nonzero lags and the zero lag bound the mod-81 energy? | 180,728.834343 with step 22 and a nonnegative cosine kernel |
 | [Global44](Global44/averages.tsv) | Can a class share a label recursion for 13 consecutive lags? | 185,857.410051 with a fixed Fejér kernel |
 | [Global45](Global45/bills.tsv) | Can overlapping signed sums encode the same pairing? | 186,309.482908 with 12 normalized ternary layers |
@@ -34,6 +49,7 @@ The [peak cross-check](Global45/peak_spectral.tsv) uses class 273 at base point 
 
 ### Verification boundary
 
+- Global42 recomputes the mod-81 and mod-243 weighted bounds. Full mode regenerates both integer correlation streams for the regular classes.
 - Global43 checks the kernel inequalities at all 81 residues and the proposed completions. Full mode rebuilds the lag streams.
 - Global44 compares class transforms and exact cyclic convolutions in five control classes. Class averaging alone can lose the signed pairing.
 - Global45 replays the signed sums and checks integer rounding, the special point and the residual bounds. The full route rebuilds the 670-class transform and the five convolution inputs. The two copies of ref/conv.bin are identical compact integer fixtures.
