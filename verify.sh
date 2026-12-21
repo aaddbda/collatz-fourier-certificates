@@ -11,3 +11,4 @@ for n in 42 43 44 45; do
   printf 'Checking Global%s\n' "$n"
   bash "Global$n/check.sh" "${1:-quick}"
 done
+python3 -B Global51-56/verify.py

@@ -4,6 +4,10 @@ Reproducible integer experiments on **670 frequency classes** in 18 fixed panels
 
 The sample has 488,430 points, grouped into 20 bins at conductor exponents 94–96. Every result below is conditional on the supplied sample, weights and error envelopes. A bound on this sample does **not** prove a density bound for unscanned classes or resolve the Collatz conjecture.
 
+## Additional finite experiments
+
+- [Global51–56](Global51-56/README.md) tracks 10,286,988 accounted classes in 18 fixed grids, with a retrospective sampling check and 41 optional Lean arithmetic checks. Its unmasked ledger is separate from the 670-class comparison below.
+
 ## Reproduce
 
 Use Python 3.11 or later, Bash and GNU sha256sum on little-endian Linux. Quick checks run in temporary directories and compare the resulting tables byte for byte.
