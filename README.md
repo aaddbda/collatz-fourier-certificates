@@ -6,6 +6,7 @@ The sample has 488,430 points, grouped into 20 bins at conductor exponents 94–
 
 ## Additional finite experiments
 
+- [Global46–50](Global46-50/README.md) compares 434 and 373 anchors, checks the directed tail and replays four supplemental first-moment estimates.
 - [Global51–56](Global51-56/README.md) tracks 10,286,988 accounted classes in 18 fixed grids, with a retrospective sampling check and 41 optional Lean arithmetic checks. Its unmasked ledger is separate from the 670-class comparison below.
 
 ## Reproduce
