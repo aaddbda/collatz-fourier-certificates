@@ -13,3 +13,7 @@ for n in 42 43 44 45; do
 done
 bash Global46-50/verify.sh
 python3 -B Global51-56/verify.py
+for d in FiniteMoments ShortSpectra; do
+  (cd "$d" && sha256sum --quiet -c SHA256SUMS)
+done
+python3 -B FiniteMoments/check.py

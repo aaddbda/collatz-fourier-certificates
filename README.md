@@ -8,6 +8,8 @@ The sample has 488,430 points, grouped into 20 bins at conductor exponents 94–
 
 - [Global46–50](Global46-50/README.md) compares 434 and 373 anchors, checks the directed tail and replays four supplemental first-moment estimates.
 - [Global51–56](Global51-56/README.md) tracks 10,286,988 accounted classes in 18 fixed grids, with a retrospective sampling check and 41 optional Lean arithmetic checks. Its unmasked ledger is separate from the 670-class comparison below.
+- [FiniteMoments](FiniteMoments/) checks a power-sum inequality, signed identities and cyclic carries from Global61 and Global69–71. The four Lean modules are independent of the sample.
+- [ShortSpectra](ShortSpectra/) compares six short transforms with a full transform on twelve fixed stress cases. Negative controls test the effect of dropping phases, signs and carries.
 
 ## Reproduce
 
@@ -15,6 +17,13 @@ Use Python 3.11 or later, Bash and GNU sha256sum on little-endian Linux. Quick c
 
 ```bash
 bash verify.sh quick
+```
+
+Quick mode also verifies both new file manifests and runs the finite integer controls. For the optional Lean checks use the toolchain pinned in FiniteMoments. The short transform replay requires NumPy and g++ with C++20 and OpenMP. Append `--bench` to the second command to measure timing.
+
+```bash
+python3 -B FiniteMoments/check.py --lean
+python3 -B ShortSpectra/replay.py
 ```
 
 For the full moment generators in Global42–45, install g++ with C++20 and OpenMP, allow several GiB of temporary disk space and run the checks sequentially.
