@@ -3,7 +3,10 @@ message: "If you use these reproducible finite Fourier benchmarks or Lean 4 modu
 title: "Fourier certificates for finite Collatz models"
 type: software
 authors:
-  - name: "canary-kwch"
+  - family-names: "Ke"
+    given-names: "Wangchaohong"
+    email: "kewangchaohong@gmail.com"
+    alias: "canary-kwch"
 version: "ledger-57-58-v1"
 date-released: "2026-12-21"
 license: Apache-2.0
