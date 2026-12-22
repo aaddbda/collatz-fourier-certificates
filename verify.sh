@@ -17,3 +17,4 @@ for d in FiniteMoments ShortSpectra; do
   (cd "$d" && sha256sum --quiet -c SHA256SUMS)
 done
 python3 -B FiniteMoments/check.py
+python3 -B Global57-58/verify.py
