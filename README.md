@@ -1,16 +1,20 @@
 # Fourier certificates for finite Collatz models
 
-Reproducible integer experiments on **670 frequency classes** in 18 fixed panels. Each class contains 729 base points. The question is how much of a weighted fourth moment survives when one compresses the two spectra while keeping the frequency pairing.
+Reproducible integer experiments, finite-sample ledgers, and standalone Lean 4 moment identities for Collatz Fourier models.
 
-The sample has 488,430 points, grouped into 20 bins at conductor exponents 94–96. Every result below is conditional on the supplied sample, weights and error envelopes. A bound on this sample does **not** prove a density bound for unscanned classes or resolve the Collatz conjecture.
+> **Scope disclaimer.** Every empirical table in this repository is conditional on the supplied finite samples, weights, and error envelopes. None of these finite-sample bounds proves a density bound for unscanned frequency classes or resolves the Collatz conjecture. The Lean 4 modules in `FiniteMoments/` and `Global22/` are independent of the data.
 
-## Additional finite experiments
+## Repository overview
 
-- [Global46–50](Global46-50/README.md) compares 434 and 373 anchors, checks the directed tail and replays four supplemental first-moment estimates.
-- [Global51–56](Global51-56/README.md) tracks 10,286,988 accounted classes in 18 fixed grids, with a retrospective sampling check and 41 optional Lean arithmetic checks. Its unmasked ledger is separate from the 670-class comparison below.
-- [Global57–58](Global57-58/README.md) adds 4,737,024 distinct classes to that ledger. The [updated index](https://github.com/aaddbda/collatz-fourier-certificates/releases/tag/ledger-57-58-v1) allows a class-by-class comparison with the round 56 release. There are 243,256,314 classes still open.
-- [FiniteMoments](FiniteMoments/) checks a power-sum inequality, signed identities and cyclic carries from Global61 and Global69–71. The four Lean modules are independent of the sample.
-- [ShortSpectra](ShortSpectra/) compares six short transforms with a full transform on twelve fixed stress cases. Negative controls test the effect of dropping phases, signs and carries.
+| Track | Scope | Key summary | Verification |
+|---|---|---|---|
+| [Global51–58](Global57-58/README.md) ([51–56](Global51-56/README.md), [57–58](Global57-58/README.md)) | Unmasked 18-panel ledger (`258,280,326` classes) | `15,024,012` accounted classes (`10,286,988` in 51–56 + `4,737,024` in 57–58), `243,256,314` open; cumulative cost `[123004.717801, 123033.016428]` vs comparison benchmark `187105` | Python replay + optional membership index + 41 Lean arithmetic checks |
+| [FiniteMoments](FiniteMoments/) | Standalone `Init`-only Lean 4 modules (`Global61`, `Global69–71`) | Proves `4900 V³ ≤ (29 A V + 41 C)²` (`Global61.polynomialAll`), signed centering identities, cyclic quotient carries, and three-channel energy/minor identities | `python3 -B FiniteMoments/check.py --lean` (Lean 4.35.0-rc2) |
+| [ShortSpectra](ShortSpectra/) | Six short transforms vs full transform on 12 fixed stress cases | Tests negative controls for dropping phases, signs, and carries | `python3 -B ShortSpectra/replay.py` (NumPy, g++ C++20, OpenMP) |
+| [Global46–50](Global46-50/README.md) | Anchor comparisons and tail checks | Compares 434 and 373 anchors, checks the directed tail, and replays four supplemental first-moment estimates | Included in `bash verify.sh quick` |
+| [Global18–45](#results-and-files) & [Global22](Global22/) | Fixed-sample fourth-moment benchmarks (`670` regular classes, `488,430` points) | Compresses two spectra while keeping frequency pairing across 20 bins at conductor exponents 94–96 | `bash verify.sh quick` / `full`; standalone Lean lemmas in `Global22/` |
+
+The [updated round 57–58 index](https://github.com/aaddbda/collatz-fourier-certificates/releases/tag/ledger-57-58-v1) allows a class-by-class comparison with the [round 51–56 release](https://github.com/aaddbda/collatz-fourier-certificates/releases/tag/ledger-51-56-v1). Do not add the unmasked 18-panel ledger totals (`Global51–58`) to the earlier 670-class experiment (`Global18–45`).
 
 ## Reproduce
 
@@ -37,6 +41,8 @@ No downloads or GPU are needed. The optional floating search in Global43/propose
 
 ## Scope of the inputs
 
+In the earlier 670-class experiment, **670 frequency classes** in 18 fixed panels each contain 729 base points (**488,430 points** total), grouped into 20 bins at conductor exponents 94–96.
+
 [Global18](Global18/panels18.tsv) records 34 finite panels of 3¹⁵ candidates each. Of these, 18 regular panels retain 670 classes at d > 16384. The other 16 are directed stress tests with d > 8388608 and 1,643 retained classes. Only the regular classes enter the Fourier sample below. [check_links.py](check_links.py) checks class identities and shared tables across stages.
 
 Both top-level modes check the recorded panel summaries. The optional raw search in `bash Global18/check.sh full` is separate. Run that command only in a fresh disposable copy on Linux with OpenMP and ample space for intermediate streams. It writes regenerated tables in place. A summary replay checks the recorded counts and intervals without re-enumerating excluded candidates.
@@ -50,6 +56,8 @@ Both top-level modes check the recorded panel summaries. The optional raw search
 These lemmas are independent of the data and do not certify the full numerical pipeline. The Python replay does not require Lean.
 
 ## Results and files
+
+The table below compares approximations on the 670-class fixed sample (`Global18–45`). It is separate from the unmasked `Global51–58` ledger above.
 
 | Experiment | Question | Fixed-sample upper endpoint |
 |---|---|---:|
@@ -71,3 +79,7 @@ The [peak cross-check](Global45/peak_spectral.tsv) uses class 273 at base point 
 - The sample lists, normalization histogram, external payment rules and the stated upstream error allowances are inputs. The benchmark 187105 is used only to compare approximations. The tables do not supply an analytic estimate for an unscanned region. There is no end-to-end Lean proof in this release.
 
 See [the mathematical notes](METHODS.md) for conventions. AI tools assisted with derivation, implementation and testing. The reproducible evidence consists of the scripts, tables and checksums.
+
+## License and citation
+
+Licensed under the [Apache License 2.0](LICENSE). If you use these benchmarks or Lean 4 modules, please see [CITATION.cff](CITATION.cff).

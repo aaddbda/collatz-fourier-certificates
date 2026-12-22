@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use these reproducible finite Fourier benchmarks or Lean 4 modules, please cite this repository."
+title: "Fourier certificates for finite Collatz models"
+type: software
+authors:
+  - name: "canary-kwch"
+version: "ledger-57-58-v1"
+date-released: "2026-12-21"
+license: Apache-2.0
+repository-code: "https://github.com/aaddbda/collatz-fourier-certificates"
+url: "https://github.com/aaddbda/collatz-fourier-certificates"
+keywords:
+  - collatz
+  - fourier-analysis
+  - lean4
+  - number-theory
+  - formal-verification
+  - reproducible-research
