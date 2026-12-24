@@ -1,5 +1,7 @@
 # Fourier certificates for finite Collatz models
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25567717.svg)](https://doi.org/10.5281/zenodo.25567717)
+
 Reproducible integer experiments, finite-sample ledgers, and standalone Lean 4 moment identities for Collatz Fourier models.
 
 > **Scope disclaimer.** Every empirical table in this repository is conditional on the supplied finite samples, weights, and error envelopes. None of these finite-sample bounds proves a density bound for unscanned frequency classes or resolves the Collatz conjecture. The Lean 4 modules in `Global74-88/lean/`, `FiniteMoments/`, and `Global22/` are independent of the numerical pipeline.
