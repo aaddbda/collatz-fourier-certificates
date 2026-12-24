@@ -1,0 +1,101 @@
+round	stage	title	finding	file	original_readme_sha256
+1	建立外域账本与首块几何约束	按导子与 d 分层的外域正部	拆出外域逐点正部，初始未覆盖部分的充分线为 223944。	history/Global1/README.md	a66ef35810ee9f44bbda02e1cd74d68d6d963cbef5d7b1526747aafb19dd9bf9
+2	建立外域账本与首块几何约束	同频强峰分组与全导子 d≤1.103 覆盖	按同频强峰分组，全导子共同覆盖到 d ≤ 1.103。	history/Global2/README.md	87ff3a8b55acbe0d8267278bdc0c6033e258ecb6dd6ac4a0ea4747537cc7599f
+3	建立外域账本与首块几何约束	首块峰值分界、第二块受限矩与三点合并付款	降低首块强峰分界，以第二块受限矩合并三点费用。	history/Global3/README.md	42c2fb8d459775cd4377b49cf7aec4b8bbcc19148492befd455be4e6030d67e5
+4	建立外域账本与首块几何约束	大陪集与首块完整三元组	引入完整三元组，将共同覆盖推至 d ≤ 1.120。	history/Global4/README.md	ba5d9e35796c2336775c2c237508f893e3ec959796e18da5ca754901a8fcc0b3
+5	建立外域账本与首块几何约束	真实词标签排除双纯峰	真实词排除双纯峰，将 W³/H 的系数压至 0.5100。	history/Global5/README.md	7d70682e08df648282e11ca5f31e9e9a7919c2b35720be7d79b8a2b398abce23
+6	建立外域账本与首块几何约束	模 243 的两行自相关与三位置排除	用模 243 的两行自相关将系数降至 0.508。	history/Global6/README.md	2e87006aebb7955f15747d6f725536aca8764f18990d5f38dae29d40acb5ec5b
+7	建立外域账本与首块几何约束	连续三点自相关与方法收益上限	把三点约束连续化，系数降至 0.5054，并测算方法极限。	history/Global7/README.md	0dd3e9884a332c27bfcf6d242ea97b4b37c9a356c784e04954e92e70609c94a5
+8	建立外域账本与首块几何约束	模 729 同类置换和真实词的类内方差	保持模 729 标签的置换排除极端相位，得到 K < 1.274。	history/Global8/README.md	0f706337d302a7fafefe8080ace9073d0ad5a09adab2be6386f46dcb11e3959d
+9	建立外域账本与首块几何约束	累计余数、逐位分块与完整平方损失	按位回收类内方差，得到 K < 1.239 和 W³ ≤ 0.355H。	history/Global9/README.md	ed08402c6ce3fc5780afa82ee8ec484d9ee41b9081c0bc93751d10c797045e06
+10	建立外域账本与首块几何约束	非等权乘积块与逐类特征值	改用不等权乘积块，共同覆盖至 d ≤ 1.157。	history/Global10/README.md	800c61c4c13b36a5fbeb2a1e0dbf279898427bc419abde827752b7fee4f05da7
+11	建立外域账本与首块几何约束	先合并乘积块，再选共同频差	先合并再选共同频差，同一覆盖范围节约 18969。	history/Global11/README.md	689f4fa5f5a6b51ef071dec4fc3612a5ffe34084ae2938fbacaccef1003ed753
+12	建立外域账本与首块几何约束	同组两峰的模长和与异组投影	同组两峰与异组投影给出 1.163 覆盖及外域充分线 187105。	history/Global12/README.md	88f228cb88fab6c85d28ce7217ad084cc6598b723e220c5e7dfa249830ef28e1
+13	寻找稀有峰并验证面板完整性	高 d 尾部的实际分桶与费用压力	高 d 分桶的两次抽样外推接近，仍需控制稀有峰。	history/Global13/README.md	c2067d4fefac0177b2029ee251b633b4866373a4937df0a768cefb30ee01859f
+14	寻找稀有峰并验证面板完整性	高 d 多面板复测与稀有峰	在高导子上换板复测，发现少量峰值使费用外推不稳。	history/Global14/README.md	1f664a1142ea68eb3ecd172551efbc484c02db477e60bc7f2ada6e5c5ecdc832
+15	寻找稀有峰并验证面板完整性	不同奇数起点的倍增链与同一 d 下的分叉	倍增后相同的 d 可能对应不同筛选结果，须追踪已付点。	history/Global15/README.md	c3845eee766aa88b5808e31ace610ddf85e2288577f17ae43d573374b2148f5d
+16	寻找稀有峰并验证面板完整性	同一频率类的 729 个基点	以每类 729 个基点为单位，分开核算两类清单的尾部。	history/Global16/README.md	31bb5bcb242bfdfd4cfdb43efcc8e170d47a31985b633bc1147674be9d9153de
+17	寻找稀有峰并验证面板完整性	两个面板高 d 清单的完整性与原费用	在 96_0 与 112 上完成整数区间完整性核验。	history/Global17/README.md	2562c0d002f0415d0676ea83abe369902d879733489fc57f98acd2a3ae7c7be9
+18	寻找稀有峰并验证面板完整性	34 个面板高 d 区域完整性与费用	34 板在各自门槛上无未决项，常规 670 类、定向 1643 类。	history/Global18/README.md	a8d31c762899415fd0db7becd45c82a874168bc46d08fd6f7dee378b1c874f0b
+19	联合矩、条件相位与有限板计算	第三、四块共用低位的加权矩与高 d 计数	高于 2²³ 的外域基数界改善逾 254 倍，尚缺费用界。	history/Global19/README.md	c383670f79b54147eff65536be5be03260e7493aef2601a5ed9c58c8afc476c7
+20	联合矩、条件相位与有限板计算	逐导子中心化差标签联合矩	在 8 个小模型的 26 层检验中心化后的有符号抵消。	history/Global20/README.md	e5ff764d613cb50adc7e4c523502cc6eb56875e85861d4c3f1fc0fe60d75b7e1
+21	联合矩、条件相位与有限板计算	频率侧比值档的批量生成	以共享模板处理 669222 行，量化比值跨档造成的损失。	history/Global21/README.md	16ce06362d5875143360d6ad0d22fbab1409f10bb6027e6c4b52a4127eccfc07
+22	联合矩、条件相位与有限板计算	按第四块分档的联合矩上界与 Lean 验收	在第四块分档内，给定第三块一阶和可控制联合矩。	history/Global22/README.md	583034aa0a8b376339eb17237d2cd363e9b6b157c560d76596c38e09bdde1569
+23	联合矩、条件相位与有限板计算	第四块分档内第三块一阶和	三行共享种子，将 669222 行归并到 223074 个种子。	history/Global23/README.md	e118b09e73785f2eeff20ecb8cbcd6e5e7ecf1cdc771340136e0767d1e5c7339
+24	联合矩、条件相位与有限板计算	条件相位抵消与困难碰撞	将困难碰撞按两个位置的奇偶分类，保留共同相位。	history/Global24/README.md	9bf04b3989195d38743cbc3760a81f332fa1299261a7f6b5ac9374cfa9210a18
+25	联合矩、条件相位与有限板计算	四个奇偶类的条件有符号和	单列前四强峰，在四个奇偶类内保留有符号和。	history/Global25/README.md	063f977e453239272bf3dd7020648ae377a8b2125f6f0271a5da1ac2328e6736
+26	联合矩、条件相位与有限板计算	九行递推与面板 94_5 的局部能量界	94_5 的九行共享缩减种子数，同时暴露局部界损失。	history/Global26/README.md	c4a3e3f5fcd29b07c5843e12c13f5c5842b083e8b1c2d0a9fc6bf726bced7f70
+27	联合矩、条件相位与有限板计算	末位置分段和第五层共享递推	末位置分段与前五层共享，在 94_5 检查 6561 组。	history/Global27/README.md	df18b88d9ee54ffc31d05651b633e9d5af70110d780795899ac7edd55f81d803
+28	联合矩、条件相位与有限板计算	94_5 上的两类奇偶合并	第五位按奇偶拆分 750 组，94_5 的放宽低于 1%。	history/Global28/README.md	a78b9b003ba62c33d2c0f714b346994b5387d5d541033e58c957f68ed29cde53
+29	联合矩、条件相位与有限板计算	固定 750 组与分板自适应	固定与自适应两种调度都通过 18 个常规面板测试。	history/Global29/README.md	26414ecaa186c008e1f728ad39034cdf8c4b5a211d173857ce0d7db7c67cd40d
+30	联合矩、条件相位与有限板计算	将整数区间计费移入 C++	将解包及分档计费移入 C++，以 Python 大整数交叉验收。	history/Global30/README.md	0b0c23848539197b095490705c61e1ec65403a9a402ce2cd9fba16eb50d92ca1
+31	联合矩、条件相位与有限板计算	精细递推末层的连续排布与整数乘法优化	重排末层复乘，18 板测试的耗时中位降幅为 15.72%。	history/Global31/README.md	863ae6a47719de6daf650d9a248b44a2c982ecb797fe70748e9fc626b935d283
+32	联合矩、条件相位与有限板计算	第五位两类内核	三板内核降耗 23.95%，18 板整板合计降耗 3.65%。	history/Global32/README.md	104568296ed50c961910638d34c69fdaa21a7900e7642ff8a027f1fc019e7557
+33	从费用转移反例到有限板调度	从后两块联合矩到原逐点正部的费用损失	仅靠后两块矩转付 670 类时，候选上界超过预算 544 倍。	history/Global33/README.md	6fb063e9d1143c9646231f24f1e941361d1103433edbf47fce561339cea75979
+34	从费用转移反例到有限板调度	同频 X 的轻端分层与定向重端复核	轻端采用四个封顶一阶矩，定向重峰另行核查。	history/Global34/README.md	5f6e3ea6192535f742d25ab1422165ae6b77f77dbd6c2c26be5f72ff2f4cf480
+35	从费用转移反例到有限板调度	四个封顶矩、连续扣减与导子 96 的 5% 检验	固定矩模型中，直接估计差函数达到 5% 需 11 阶。	history/Global35/README.md	1b6a639b47b9eb807d31f413b7cafce1c690821b61110697100d96b4cc015e48
+36	从费用转移反例到有限板调度	同频尾部计数与两套门槛的共享细分	共享同频细分，同时比较 144 与 288 个门槛。	history/Global36/README.md	6aa79b38558b65cee4539ab1d5c6aab03526fba373aba3ceb058886963dcf2f2
+37	从费用转移反例到有限板调度	同频条件能量、三位置共享递推与整组免算	162810 个三元组中，68616 个免算循环相关。	history/Global37/README.md	c48d7498dc75a5d510fce73351471eaebff0bbe0e6089442bf54c0ceeb0a2386
+38	从费用转移反例到有限板调度	第二块条件矩、三位置总能量与等权三阶反例	三位置总量可排除首个构造，单增三阶矩仍不足。	history/Global38/README.md	eb9839f101fb7d504900da5ac3d4b01b5f6ece5e1ba13a82b9ae3a1f18b1f721
+39	从费用转移反例到有限板调度	三位置总量与两阶条件矩的超预算反例	保留三位置总量与两阶条件矩，仍有超预算的放宽模型。	history/Global39/README.md	dcd7df2a28f5d495c380ba3584e42f57f49a967db00bfaebd1dc353a26cc8fa5
+40	从费用转移反例到有限板调度	累计重端下界、连续代理与漏计余量	连续扣减最敏感于 [1, 9/8]，粗尾计数精度不足。	history/Global40/README.md	4af736ba261e67c89420b0080a7fa217dfb015410309c933d0f02bc10f55d9a8
+41	从费用转移反例到有限板调度	动态下界与有限面板调度收尾	动态生成下界，核查 488430 个点后冻结有限板调度。	history/Global41/README.md	a05bdfcf8be7a266c5fee37ee8463c2e4111b9225510738dd75126e89f8bc801
+42	直接四次和、位移和陪集	同频四次和、位移自相关与定向已付点	把模 81 的同频四次和拆为零位移和 40 对非零位移。	history/Global42/README.md	e83d60c471b94ae0f167a66e0296977339722369c618118d64ac162097fd18d1
+43	直接四次和、位移和陪集	同频非零位移和与 96_2 异常峰	测试步长 22 的 13 个位移，对 96_2 异常峰单列核查。	history/Global43/README.md	e49ebc9c06b031c012d7fe85eed154d82992fc5498cbc2f1b1cc92ee1c2318db
+44	直接四次和、位移和陪集	连续 13 位移的整类求和与平均损失	整类合并连续 13 个位移，测量导子平均带来的损失。	history/Global44/README.md	ebfa99ebd55ceba70dfc28ca752862eaacaa006096cd60a5b292d48c77745fd0
+45	直接四次和、位移和陪集	整类卷积里的有符号配对	先合并有符号配对，检验按模长和三进制阶分组的损失。	history/Global45/README.md	18552de39e76d31519fe91d287b42581ed5848a22075007ab7c5626b79da1aee
+46	直接四次和、位移和陪集	宽核、非负门槛与未扫域高尾	放弃第二层恒负的假设，改用非负门槛和超额。	history/Global46/README.md	69618c24bb6d92af369af1e8e417db59f858910fe89b184c12a48cf8ab2f9001
+47	直接四次和、位移和陪集	高尾筛选与三位置条件矩	定向高尾 118 个候选中，27 位移判据排除 115 个。	history/Global47/README.md	077525344e9a569dcbec55ef9ed4c91e544e4dea7ddf0d1d2fc1cec0985f6b9d
+48	直接四次和、位移和陪集	共同差标签与 27 档条件矩	共同差标签给出 27 档条件矩，仍依赖逐类输入。	history/Global48/README.md	687d3b76d5122d1040a8d829bacad7ef1ec64b393b32de5dcca1196fa8589d6d
+49	直接四次和、位移和陪集	跨类正交与筛选回流	整补 462 个三元陪集，28 个高处单付、434 个低处合并。	history/Global49/README.md	1281ad2e7607e51bbda5bee2f2759b32096c54f719bf0c01d67a93033e566a6f
+50	直接四次和、位移和陪集	低处条件矩与跨类共同余类	373 个锚点给出低处四个条件矩，省去 1302 类逐类递推。	history/Global50/README.md	773b55e188418b4f3e0110855c0b495882a4c24c35067f886892836df673ccaf
+51	分带普查与剩余部分抽样	无掩码连续代理的分层试算	三板试算无掩码连续代理，最高剩余档先核 960 类。	history/Global51/README.md	e11956a1e5220fd1359ca6d85c7e82f453280bfa611c83a17efb853d05fe8f76
+52	分带普查与剩余部分抽样	18 板最高剩余档整数普查	补齐 5182 类，18 板在 (8192, 16384] 共核 6142 类。	history/Global52/README.md	bdd3e399fad7003475c02651d62aeba6e298eca790e65dd2f692cd6a8fd7b0e8
+53	分带普查与剩余部分抽样	第二块四次和排序及低分首块异常峰	核完 (4096, 8192] 余下 66887 类，回查低分异常峰。	history/Global53/README.md	243b0db30885d59c61f3f4abbd4319a9421a6d3af19b004118f8ed77aec1212e
+54	分带普查与剩余部分抽样	第二块排序、全基点计算与低分首块异常峰	核完 (2048, 4096] 余下 455369 类，覆盖全部基点。	history/Global54/README.md	3617c9a9c19bc784701053b022108d8843714288156bdb2b5ef2fa46d2854eec
+55	分带普查与剩余部分抽样	1024 至 2048 档的全基点核算	GPU 与 CPU 分工，完成 (1024, 2048] 余下 2185046 类。	history/Global55/README.md	f29886a2de72ab99bd3b93ca8d2cda34436d4ac983ed692658c4f0c6fcff4ce6
+56	分带普查与剩余部分抽样	512 至 1024 档的同频四次和	分块存储，完成 (512, 1024] 余下 7566284 类。	history/Global56/README.md	3e6ddd6c0ce87b6be45945f91abe71cf815042c3c938973ea20d4af4c7fa83e8
+57	分带普查与剩余部分抽样	双门槛交集与极端点单付	在 (256, 512] 抽取 4718592 类，保留双门槛和单付。	history/Global57/README.md	352bc58e5e1d23d60f43f3312c8f79a6dfb441f5218d18c1f6fdf1af23e4a443
+58	分带普查与剩余部分抽样	独立样本、两板完整高端与首块六次矩门槛	独立补样 18432 类，固定 18 板账本余量 64071.983572。	history/Global58/README.md	1683002f2364a2bb8cc5c79b3c9d1db282040f24de4d1fbf0927b021dab90473
+59	六次联合矩和三子共享试验	固定总长碰撞、模 27 分组与同频平方权	固定总长并剥离共同后缀，检验模 27 短段平均。	history/Global59/README.md	849841107f9fff41371075b2a98efefb6ca0057ad4e898ebaa5b655024370f21
+60	六次联合矩和三子共享试验	同频平方权、整陪集矩与筛选回流	无根号六次联合矩中模 27 更省，整补引回档外强峰。	history/Global60/README.md	c982632c9367244413d674ac2beb068b9aed32d3fc10bece21491294a9b87098
+61	六次联合矩和三子共享试验	统一封顶的整板六次联合矩	两板各抽 16384 类，模 27 有超线批，模 243 全部通过。	history/Global61/README.md	e6497cc933152fb4d9857762367e197b6baadf99f4cfc24d1298aa9629454640
+62	六次联合矩和三子共享试验	换样复核与整板卷积成本	独立换样比较模 81 与 243，整板稠密卷积仍不可行。	history/Global62/README.md	bfefab2dbe7a4f6835b87e30b2c6ef11c4fb51137e95e1410fcc55e683249bff
+63	六次联合矩和三子共享试验	模 243 的 122 组配对与按类结算	统一封顶出现超线批，按类保留后两块权重可通过。	history/Global63/README.md	a28e2ef8f594618316b1e07ac8a7fd6d9390074d3125ea35dfa2874af73eada7
+64	六次联合矩和三子共享试验	按类封顶后的两个条件平方和	新 54 批均低于 85% 观察线，保留旧 94_2 极端批。	history/Global64/README.md	68ed0522e455151689d4c1ce2259c03737824cfea02009d735915b5451afeafe
+65	六次联合矩和三子共享试验	三类加权总量与有符号内积	前九组直接求内积 T，比拆十八组减少柯西放宽。	history/Global65/README.md	31468775758dd7fa1a70ad0cf4f1fd7281b045cafe5e2be573eb8c7f83a8a68c
+66	六次联合矩和三子共享试验	低阶有符号内积与前九组选取	最低两阶符号回收部分费用，扩大模数反而更慢。	history/Global66/README.md	de9e08a03860e8fbb44999b9062a8b3552bdb0dd440f49e7860770db647cdada
+67	六次联合矩和三子共享试验	固定模数下的三子共享递推	从头共享三子递推需单子耗时的 3.67 至 4.23 倍。	history/Global67/README.md	ecc79eed8f846b1ccc21a78d29750fe51969305818253e5516147cbc2f7c408a
+68	保留符号，测试尾部停止条件	本原频率的三子质量差与导子 96 留出检验	导子 96 的旧六次矩界仍超最宽目标约 4.12 × 10¹¹ 倍。	history/Global68/README.md	973e4176ecd64d2a0026f9d6dcb1cb67abbde19f4b51f46c353b67356541a6b1
+69	保留符号，测试尾部停止条件	六份词的中心化配对	比较六份词的两种分配，优先保留模 9 的有符号配对。	history/Global69/README.md	c1fec3994a8cf25d0cf3723883b06a5bf4736580996e6b8a54c6d0fc8a068e75
+70	保留符号，测试尾部停止条件	模 9 共同余类递推与三子质量差	共同余类递推保留进位，低位质量仍不足以控制高位差。	history/Global70/README.md	cb2dbc72329d61c8cf8030f02cfca447a34dac65515c067d0cb5b9fe3a55e81a
+71	保留符号，测试尾部停止条件	九倍差自相关与同频四次和	六个短变换恢复九倍差自相关，可复用短谱求更细的矩。	history/Global71/README.md	4577a296ba08aa93a37945efe7325cc6216793493d33f5d2061db637ce57b8c6
+72	保留符号，测试尾部停止条件	保留有符号抵消的面板验收	发现固定单付反例，96_G 只精读 2156 / 16384 个值。	history/Global72/README.md	1f4b0904e6c1573ff09efc2ecdca1e0e1c5bebbc144977bbd2a5a088e127d95b
+73	保留符号，测试尾部停止条件	未读部分的 J 能否整组合并	尾部可省去逐类细谱，仍须生成首块，未见稳定提速。	history/Global73/README.md	473c01c2e908cd0f507b7af37872f31274325d5ffbee4b53da134e35110156b2
+74	保留符号，测试尾部停止条件	从 32 档条件三次矩到两个同频总量	以 3R + 2T/3 控制尾部，96_E 占其局部限额 64.61%。	history/Global74/README.md	d0d3d970e9ff54209dcdefc5f5b56843c130d551f1fbb20e338e44fd75ba4bb6
+75	保留符号，测试尾部停止条件	最高导子层必须保留多少符号	将选择掩码纳入变换，最高导子层整体柯西界超支。	history/Global75/README.md	68c64d3d2e82b8fd2a1f178b8c5d29baf93faff1c2c6335ca5623a8e0104b479
+76	保留符号，测试尾部停止条件	两点配对与单门槛正部和	排除零权位置，将尾部转为一个固定门槛的加权正部。	history/Global76/README.md	ea52f5a8321cf9ef6031e7669e5061a310e0684d6b709cc8a2c214e6eb180884
+77	正部、三次式与完整核	用一阶和、三阶和控制 Jensen 正部	Jensen 解耦在五组样本均满足 14%，仍须生成首块。	history/Global77/README.md	83e3707f0c0f62f6be2c1d8481b16f580f91b93b4d0ed2e62787ae570b081ace
+78	正部、三次式与完整核	用首块短前缀定位三阶异常峰	四位前缀找到 D、E 的前四峰，F30 首峰仅排第 40。	history/Global78/README.md	7fe46f97d0e6a75ea8885e8c1b6fcc7d6d2b12efa04bba622b045e8b7b845d5c
+79	正部、三次式与完整核	五位前缀分档后的有符号余项	五位前缀配三次整式通过七组，瓶颈在三列系数的生成。	history/Global79/README.md	746e38fb05ba0044dee7a13c4531f1f459586523f6594478f88ae7d1c12e949f
+80	正部、三次式与完整核	从滚动五位前缀直接批算同频三次式	同频三次式批算单次从 82.88 秒降至 14.99 秒。	history/Global80/README.md	2607257a62a83bba21844d4411cf6a084f59bfa0b94cd63cc95ed77fd41be455
+81	正部、三次式与完整核	分段漏项能量能否代替末位递推	三种截断均过有限门槛，未见加速，保留完整递推。	history/Global81/README.md	44708779be05b7d805c89d49bfb3e3dfb1b97d8e8ba115d03e80247bc94a056f
+82	跨类抵消、公共权和相位约束	跨频率类的有符号联合矩	连续块与完整陪集的 B 均超过 3.8，仍守各自限额。	history/Global82/README.md	6eba94c13d98f5d6f823735d700a75281cb4cde72b72578d982c70495fc2f36e
+83	跨类抵消、公共权和相位约束	每倍 24 档的有符号联合矩	每倍 24 档保留共同差，但父组三通道未降低计算量。	history/Global83/README.md	60be6203c8cf10310f778bfeecc129e07dc9a758064cd768ee51f048fe454eda
+84	跨类抵消、公共权和相位约束	九位置方差的直接循环自相关与跨档付款	从九槽取得方差，386146 个指定组通过 1.34 倍检验。	history/Global84/README.md	261dc89f31a1bd4353e53db618b2b2e4b715cb1b5ab223de514eb21e1db261b5
+85	跨类抵消、公共权和相位约束	用三个共同差识别高峰，按权重控制第四项	150161 组省去第四个复相关，保留指定高峰余项。	history/Global85/README.md	da790c6650dcc6e7626a708fb1ec892f43a7299080d777c626d2eae640ff4002
+86	跨类抵消、公共权和相位约束	普通组第四项的加权总量与高峰补算	三份固定名单只补算 2810 组第四项，未推广至新板。	history/Global86/README.md	911d0f56f749680c602a6e0d47160a13c00608aad9f5d29c18ca2898fd476cee
+87	跨类抵消、公共权和相位约束	共同差标签的低阶截断能否同时控制 U₃、U₄	原权低阶截断失效，移项后换样仍有 34.12% 的误差。	history/Global87/README.md	90cd7f044559a20bb5dbbaa37d2a442cbfb1abc86a529a4036a8cb19cddf3118
+88	跨类抵消、公共权和相位约束	同频联合三次式的跨类抵消	公共权重保留真实值，独有项用档内最大值，三组通过。	history/Global88/README.md	491470688dc2ef96c42cef42e9000c6d885cbf0c6003c8a9085fdd0792910eab
+89	跨类抵消、公共权和相位约束	把九方向公共费用归结到 16 个平方正部总量	把公共项归约为 16 个平方正部和，C 的放宽约 0.28%。	history/Global89/README.md	2bc3cc0ecebacde1b1737060d0d450e7783bbf30c13beac0e515009b7cbc0d63
+90	跨类抵消、公共权和相位约束	只知能量能否控制 16 个平方正部	仅保留能量及相关模长，C 的放宽模型可增逾 2.38%。	history/Global90/README.md	161f1a593263e47b72464287af31ae6f0a82cb060c9424a9a86579d3fd2d6aa0
+91	跨类抵消、公共权和相位约束	能量已决定符号时，换一个角度问题	自适应一位相位使 C 的 Z 增幅控制在 1.666410% 内。	history/Global91/README.md	af2c00c06dcf868265362c69ba4a4eaba2d9fc7732226c89e2ed71eedc32cae6
+92	跨类抵消、公共权和相位约束	自适应相位判定与未决费用	区间无法判定时合并付款，C 的新增费用守住 0.04150%。	history/Global92/README.md	d12afa1928e8fe13cb3505bef242385ad026ab337d9ab9b023e2f36ec1bbe57e
+93	从三子方向到固定二次式	保留三子方向后，跨类上界需要哪些信息	保留三子权重相对位置，64 等分使四种口径均达标。	Review93-97/Global93/README.md	bfb51e1f2050a5e39d185d35ffe1a509415177dd94cff35f9a885552cdad8118
+94	从三子方向到固定二次式	把 64 等分的三项余部压成一个无权多项式总量	L 的 797161 个未选槽归约到整块无权多项式上界。	Review93-97/Global94/README.md	2a999e80ead5c295ecbdb32b1e3a5d5e69685db2cd3bdbfda681486bf9edfbf0
+95	从三子方向到固定二次式	连续窗口 Π 的四项分解与解析上界	完整核给出 Π/2³³⁶ ≤ 125.647949672，提出两条充分路线。	Review93-97/Global95/README.md	2781f25bf6ddac58eabd0f1521c8b7ccc39397adf8aad693f9485d7646c8615f
+96	从三子方向到固定二次式	非负六次总量与四对共轭频率	路线 B 用 32 段固定二次式得到 U ≤ 135.645253258。	Review93-97/Global96/README.md	f80f2c81bebd79ae732a227af395a59d3b6ddaaa67a043474f479aeeecfb92aa
+97	从三子方向到固定二次式	固定 32 段二次式的未读加权和	单列孤峰，未读部分转成前缀报价及 30 条累计尾和。	Review93-97/Global97/README.md	94ef95795b40a353646dc19692880ffc0483d306e0c394fe8025519cdc12c7d4
+98	格内分数、加权离差及交叉项	格内位置能补回多少右支费用	保留 2201 格与 16 个尖峰，将格内位置归约为加权份额。	Global98/README.md	389cd3466992190aabcac8337e263c58d0688c8fedd11b4397bd1cfac61f3bd6
+99	格内分数、加权离差及交叉项	只检查哪些组能守住 40%	两窗共用清单最少 22 组，增加一组可少取三个二阶和。	Global99/README.md	2657be9541a79187c05ca2cbf85450e456e82dd56c65f3c4eae7a64cfec95d05
+100	格内分数、加权离差及交叉项	控制高峰和密集组之间的交叉项	窗口 6 的交叉项由密集平方和及一项方向条件控制。	Global100/README.md	4ebac747a5268e2f4c7bb7b51a654685e00fcb832fcc4e42cea9046e65dbc3a8
