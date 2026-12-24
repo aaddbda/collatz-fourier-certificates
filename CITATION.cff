@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use these reproducible finite Fourier benchmarks or Lean 4 modules, please cite this repository."
+message: "If you use these reproducible finite Fourier benchmarks, out-of-sample negative controls, or Lean 4 modules, please cite this repository."
 title: "Fourier certificates for finite Collatz models"
 type: software
 authors:
@@ -8,8 +8,8 @@ authors:
     email: "kewangchaohong@gmail.com"
     alias: "canary-kwch"
     affiliation: "East China University of Science and Technology"
-version: "ledger-57-58-v1"
-date-released: "2026-12-21"
+version: "1.0.0"
+date-released: "2026-12-24"
 license: Apache-2.0
 repository-code: "https://github.com/aaddbda/collatz-fourier-certificates"
 url: "https://github.com/aaddbda/collatz-fourier-certificates"
