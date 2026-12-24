@@ -8,6 +8,7 @@ Reproducible integer experiments, finite-sample ledgers, and standalone Lean 4 m
 
 | Track | Scope | Key summary | Verification |
 |---|---|---|---|
+| [Global96-HealthCheck](Global96-HealthCheck/README.md) ([中文](Global96-HealthCheck/README.zh-CN.md)) | 20-panel out-of-sample `j = 96` negative control (`STOP_LOSS_TRIGGERED`) | Random primitive `j = 96` stress test (`b >= 13`): **5/20 panels > `187,105`**, mean `196,680.26` vs median `80,411.88`, max `1,101,980.00` (`rand96_15`); [receipt & Windows v1.1 release](https://github.com/aaddbda/collatz-fourier-certificates/releases/tag/global96-healthcheck-v1) | `python3 -B Global96-HealthCheck/verify.py` (`--spot-check` for NumPy `complex128`) |
 | [Global1–100](Global1-100/README.md) ([中文](Global1-100/README.zh-CN.md)) | 100-round milestone archive (`Global1–100`, 11-page [overview PDF](Global1-100/Global1-100-Overview-zh.pdf)) | Four-bin weighted collision & signed cross-term projection (`G98–100`): `L` gives `Q ≤ 84.873097234729` (main) / `84.869165479807` (control) vs line `84.874964360893...`, plus 81-point reflection witness on `win=6`; [full review zip & PDF](https://github.com/aaddbda/collatz-fourier-certificates/releases/tag/finite-fourier-1-100-v1) | `python3 -B Global1-100/verify.py` (exact rational audit + 13 `Init`-only Lean modules via `--lean`) |
 | [Global74–88](Global74-88/README.md) ([中文](Global74-88/README.zh-CN.md)) | Finite conductor-96 experiments & negative controls (15 rounds, overlapping sets) | Shared-weight split (`G88`, 9/9 at 48 bins/doubling), mod-3 folding (`G86`, `2,810/386,146` direct fourth-lag checks), `G80 K=5` reference kernel, and counterexamples (`G75`, `G82`, `G87`, `G88`); [6 deduplicated archives](https://github.com/aaddbda/collatz-fourier-certificates/releases/tag/finite-fourier-74-88-v1) | `python3 -B Global74-88/verify.py --lean` (33 tables + 15 `Init`-only Lean modules) |
 | [Global51–58](Global57-58/README.md) ([51–56](Global51-56/README.md), [57–58](Global57-58/README.md)) | Unmasked 18-panel ledger (`258,280,326` classes) | `15,024,012` accounted classes (`10,286,988` in 51–56 + `4,737,024` in 57–58), `243,256,314` open; cumulative cost `[123004.717801, 123033.016428]` vs comparison benchmark `187105` | Python replay + optional membership index + 41 Lean arithmetic checks |
@@ -29,6 +30,7 @@ bash verify.sh quick
 Quick mode also checks the incremental ledger, file manifests and finite integer controls. The large membership indices and Lean replays are optional. For the optional Lean checks use the toolchain pinned in FiniteMoments. The short transform replay requires NumPy and g++ with C++20 and OpenMP. Append `--bench` to the second command to measure timing.
 
 ```bash
+python3 -B Global96-HealthCheck/verify.py --spot-check
 python3 -B Global1-100/verify.py --lean
 python3 -B Global74-88/verify.py --lean
 python3 -B FiniteMoments/check.py --lean

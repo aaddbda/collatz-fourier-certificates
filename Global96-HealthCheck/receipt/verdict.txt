@@ -1,0 +1,10 @@
+﻿=== Collatz Global96 Route Health Check Verdict ===
+RandomNewPanels: 20
+Mean_Panel_x6_ge13_hi: 196680.26
+Max_Panel_x6_ge13_hi:  1101980.00
+Mean_Panel_x6_done_hi: 198368.58  (hist j=96 mean ~83050, 96_2 ~144791, global limit 187105)
+Max_Panel_x6_done_hi:  1101980.00
+Max_Single_Peak_x6_hi: 835480.65
+Count_Over_96_2_144791: 5
+Count_Over_Global_187105: 5
+OverallVerdict: STOP_LOSS_TRIGGERED (panel exceeded 187105)

@@ -1,0 +1,4 @@
+﻿ComputerName: DESKTOP-S6NI57L
+Cores: 32
+Time: 2026-12-24T19:59:22.9981695+08:00
+
